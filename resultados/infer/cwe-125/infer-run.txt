@@ -1,0 +1,8 @@
+Capturing in make/cc mode...
+Found 1 source file to analyze in /home/mayara/TCC/infer-referencia/cwe-125/infer-out
+cwe-125.c starting
+cwe-125.c DONE
+cwe-125.c starting
+cwe-125.c DONE
+
+  No issues found  

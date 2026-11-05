@@ -1,0 +1,201 @@
+[1179][environment] CWD = /home/mayara/TCC/infer-referencia/cwe-787
+[1179][environment] No .inferconfig file found
+[1179][environment] Project root = /home/mayara/TCC/infer-referencia/cwe-787
+[1179][environment] INFER_ARGS =   @/tmp/args.tmp.f4c05b --progress-bar-style multiline
+[1179][environment] command line arguments:   infer run -- gcc -c cwe-787.c
+[1179][environment] Available memory at startup: 7071 MB
+[1179][environment] Active checkers: self-in-block (C/C++/ObjC), parameter-not-null-checked (C/C++/ObjC), static-constructor-stall-checker (C/C++/ObjC), starvation (C/C++/ObjC, Java), racerd (C/C++/ObjC, C#/.Net, Java), pulse (C/C++/ObjC, C#/.Net, Erlang, Hack, Java, Python, Rust, Swift), liveness (C/C++/ObjC), inefficient-keyset-iterator (Java), fragment-retains-view (Java), swift-objc-nullability (Swift)
+[1179][environment] Scheduler: restart
+[1179][environment] Cores used: 16
+[1179][environment] Infer version v1.3.0
+[1179][environment] Copyright 2009 - present Facebook. All Rights Reserved.
+[1179][environment] 
+[1179][   progress] Capturing in make/cc mode...
+[1179][      debug] 
+[1179][      debug] *** Beginning capture of file /home/mayara/TCC/infer-referencia/cwe-787/cwe-787.c ***
+[1179][      debug] Elapsed: 64ms.
+[1179][      debug] GC stats for capture:
+[1179][      debug]   minor_words: 81677
+[1179][      debug]   promoted_words: 47956
+[1179][      debug]   major_words: 92030
+[1179][      debug]   minor_collections: 1
+[1179][      debug]   major_collections: 0
+[1179][      debug]   compactions: 0
+[1179][      debug]   top_heap_words: 5067657
+[1179][      debug]   
+[1179][environment] Parallel jobs: 16
+[1179][   progress] Found 1 source file to analyze in /home/mayara/TCC/infer-referencia/cwe-787/infer-out
+[1186][   progress] cwe-787.c starting
+[1186][   progress] cwe-787.c DONE
+[1186][   progress] cwe-787.c starting
+[1186][   progress] cwe-787.c DONE
+[1184][   progress] cwe-787.c starting
+[1184][   progress] cwe-787.c DONE
+[1179][      debug] restart count: 3
+[1179][      debug] Backend stats:
+[1179][      debug]   cache stats: name=attributes; hit rate=93%; total queries=159
+[1179][      debug]   cache stats: name=int_widths; hit rate=75%; total queries=8
+[1179][      debug]   cache stats: name=summaries; hit rate=25%; total queries=24
+[1179][      debug]   cache stats: name=tenvs; hit rate=81%; total queries=26
+[1179][      debug]   summary_file_try_load= 18
+[1179][      debug]   summary_read_from_disk= 3
+[1179][      debug]   summary_specializations= 0
+[1179][      debug]   ondemand_procs_analyzed= 2
+[1179][      debug]   ondemand_double_analysis_prevented= 0
+[1179][      debug]   ondemand_recursion_cycle_restart_limit_hit= 0
+[1179][      debug]   ondemand_callchain_limit_hit= 0
+[1179][      debug]   proc_locker_lock_time_user= 0.00036900
+[1179][      debug]   proc_locker_lock_time_sys= 0.00044000
+[1179][      debug]   proc_locker_lock_time_wall= 0.00083286
+[1179][      debug]   proc_locker_lock_time_oncpu_pct= 97%
+[1179][      debug]   proc_locker_unlock_time_user= 0.00016400
+[1179][      debug]   proc_locker_unlock_time_sys= 0.00011000
+[1179][      debug]   proc_locker_unlock_time_wall= 0.00027828
+[1179][      debug]   proc_locker_unlock_time_oncpu_pct= 98%
+[1179][      debug]   restart_scheduler_useful_time_user= 0.02359900
+[1179][      debug]   restart_scheduler_useful_time_sys= 0.00000000
+[1179][      debug]   restart_scheduler_useful_time_wall= 0.02364283
+[1179][      debug]   restart_scheduler_useful_time_oncpu_pct= 100%
+[1179][      debug]   restart_scheduler_total_time_user= 0.02360300
+[1179][      debug]   restart_scheduler_total_time_sys= 0.00159200
+[1179][      debug]   restart_scheduler_total_time_wall= 0.02524216
+[1179][      debug]   restart_scheduler_total_time_oncpu_pct= 100%
+[1179][      debug]   pulse_aliasing_contradictions= 0
+[1179][      debug]   pulse_args_length_contradictions= 0
+[1179][      debug]   pulse_captured_vars_length_contradictions= 0
+[1179][      debug]   pulse_disjuncts_dropped= 0
+[1179][      debug]   pulse_interrupted_loops= 1
+[1179][      debug]   pulse_unknown_calls= 0
+[1179][      debug]   pulse_unknown_calls_on_hack_resource= 0
+[1179][      debug]   pulse_summaries_contradictions= 0
+[1179][      debug]   pulse_summaries_unsat_for_caller= 0
+[1179][      debug]   pulse_summaries_unsat_for_caller_percent= 0
+[1179][      debug]   pulse_summaries_with_some_unreachable_nodes= 0
+[1179][      debug]   pulse_summaries_with_some_unreachable_nodes_percent= 0
+[1179][      debug]   pulse_summaries_with_some_unreachable_returns= 0
+[1179][      debug]   pulse_summaries_with_some_unreachable_returns_percent= 0.0%
+[1179][      debug]   pulse_summaries_count= [4 -> 1, 8 -> 1]
+[1179][      debug]   pulse_summaries_total_disjuncts= 12
+[1179][      debug]   pulse_summaries_count_0_continue_program= 0
+[1179][      debug]   pulse_summaries_count_0_percent= 0
+[1179][      debug]   timeouts= 0
+[1179][      debug]   timings= timings for liveness:
+[1179][      debug]     p10: 0.000398s p20: 0.000398s p30: 0.000465s p40: 0.000597s
+[1179][      debug]     p50: 0.000729s p60: 0.000862s p70: 0.000994s p80: 0.001061s
+[1179][      debug]     p90: 0.001061s p95: 0.001061s p96: 0.001061s p97: 0.001061s
+[1179][      debug]     p98: 0.001061s p99: 0.001061s p99.9: 0.001061s p99.99: 0.001061s 
+[1179][      debug]   timings for parameter-not-null-checked:
+[1179][      debug]     p10: 0.000095s p20: 0.000102s p30: 0.000112s p40: 0.000125s
+[1179][      debug]     p50: 0.000149s p60: 0.000174s p70: 0.000184s p80: 0.000189s
+[1179][      debug]     p90: 0.000193s p95: 0.000193s p96: 0.000193s p97: 0.000193s
+[1179][      debug]     p98: 0.000193s p99: 0.000193s p99.9: 0.000193s p99.99: 0.000193s 
+[1179][      debug]   timings for pulse:
+[1179][      debug]     p10: 0.018247s p20: 0.018247s p30: 0.019355s p40: 0.021571s
+[1179][      debug]     p50: 0.023787s p60: 0.026003s p70: 0.028219s p80: 0.029327s
+[1179][      debug]     p90: 0.029327s p95: 0.029327s p96: 0.029327s p97: 0.029327s
+[1179][      debug]     p98: 0.029327s p99: 0.029327s p99.9: 0.029327s p99.99: 0.029327s 
+[1179][      debug]   timings for racerd:
+[1179][      debug]     p10: 0.000436s p20: 0.000436s p30: 0.000538s p40: 0.000741s
+[1179][      debug]     p50: 0.000943s p60: 0.001146s p70: 0.001349s p80: 0.001451s
+[1179][      debug]     p90: 0.001451s p95: 0.001451s p96: 0.001451s p97: 0.001451s
+[1179][      debug]     p98: 0.001451s p99: 0.001451s p99.9: 0.001451s p99.99: 0.001451s 
+[1179][      debug]   timings for self-in-block:
+[1179][      debug]     p10: 0.000010s p20: 0.000010s p30: 0.000011s p40: 0.000011s
+[1179][      debug]     p50: 0.000013s p60: 0.000015s p70: 0.000021s p80: 0.000030s
+[1179][      debug]     p90: 0.000036s p95: 0.000036s p96: 0.000036s p97: 0.000036s
+[1179][      debug]     p98: 0.000036s p99: 0.000036s p99.9: 0.000036s p99.99: 0.000036s 
+[1179][      debug]   timings for starvation:
+[1179][      debug]     p10: 0.000390s p20: 0.000390s p30: 0.000418s p40: 0.000476s
+[1179][      debug]     p50: 0.000533s p60: 0.000590s p70: 0.000647s p80: 0.000676s
+[1179][      debug]     p90: 0.000676s p95: 0.000676s p96: 0.000676s p97: 0.000676s
+[1179][      debug]     p98: 0.000676s p99: 0.000676s p99.9: 0.000676s p99.99: 0.000676s 
+[1179][      debug]   timings for static-constructor-stall-checker:
+[1179][      debug]     p10: 0.000110s p20: 0.000173s p30: 0.000257s p40: 0.000327s
+[1179][      debug]     p50: 0.000352s p60: 0.000378s p70: 0.000458s p80: 0.000556s
+[1179][      debug]     p90: 0.000630s p95: 0.000630s p96: 0.000630s p97: 0.000630s
+[1179][      debug]     p98: 0.000630s p99: 0.000630s p99.9: 0.000630s p99.99: 0.000630s 
+[1179][      debug]   timings for preanalysis:
+[1179][      debug]     p10: 0.000740s p20: 0.000939s p30: 0.001205s p40: 0.001433s
+[1179][      debug]     p50: 0.001546s p60: 0.001660s p70: 0.001872s p80: 0.002117s
+[1179][      debug]     p90: 0.002301s p95: 0.002301s p96: 0.002301s p97: 0.002301s
+[1179][      debug]     p98: 0.002301s p99: 0.002301s p99.9: 0.002301s p99.99: 0.002301s 
+[1179][      debug]   
+[1179][      debug]   longest_proc_duration_heap= [
+[1179][      debug]   34112us: cwe-787.c: main
+[1179][      debug]   23178us: cwe-787.c: registrar_nome
+[1179][      debug]   ]
+[1179][      debug]   process_times_user= 0.05559800
+[1179][      debug]   process_times_sys= 0.01275200
+[1179][      debug]   process_times_wall= 1.92257145
+[1179][      debug]   process_times_oncpu_pct= 4%
+[1179][      debug]   useful_times_user= 0.05367200
+[1179][      debug]   useful_times_sys= 0.01223800
+[1179][      debug]   useful_times_wall= 0.06605293
+[1179][      debug]   useful_times_oncpu_pct= 100%
+[1179][      debug]   spec_store_times_user= 0.00118400
+[1179][      debug]   spec_store_times_sys= 0.00016400
+[1179][      debug]   spec_store_times_wall= 0.00136663
+[1179][      debug]   spec_store_times_oncpu_pct= 99%
+[1179][      debug]   
+[1179][      debug] GC stats for backend_stats.gc_stats_add.:
+[1179][      debug]   minor_words: 1.04858e+06
+[1179][      debug]   promoted_words: 33907
+[1179][      debug]   major_words: 0
+[1179][      debug]   minor_collections: 1
+[1179][      debug]   major_collections: 0
+[1179][      debug]   compactions: 0
+[1179][      debug]   top_heap_words: 81119376
+[1179][      debug]   
+[1179][      debug] GC stats for backend_stats.gc_stats_max.:
+[1179][      debug]   minor_words: 1.04858e+06
+[1179][      debug]   promoted_words: 33907
+[1179][      debug]   major_words: 0
+[1179][      debug]   minor_collections: 1
+[1179][      debug]   major_collections: 0
+[1179][      debug]   compactions: 0
+[1179][      debug]   top_heap_words: 5104521
+[1179][      debug]   
+[1179][      debug] Average over 16 processes
+[1179][      debug] GC stats for backend_stats.gc_stats_average.:
+[1179][      debug]   minor_words: 65536
+[1179][      debug]   promoted_words: 2119.19
+[1179][      debug]   major_words: 0
+[1179][      debug]   minor_collections: 0
+[1179][      debug]   major_collections: 0
+[1179][      debug]   compactions: 0
+[1179][      debug]   top_heap_words: 5069961
+[1179][      debug]   
+[1179][      debug] Analysis phase finished in 164ms
+[1179][      debug] backend_stats.scheduler_process_analysis_time_user= 0.06443500
+[1179][      debug] backend_stats.scheduler_process_analysis_time_sys= 0.03743000
+[1179][      debug] backend_stats.scheduler_process_analysis_time_wall= 0.16393736
+[1179][      debug] backend_stats.scheduler_process_analysis_time_oncpu_pct= 62%
+[1179][      debug] GC stats for analysis_scheduler:
+[1179][      debug]   minor_words: 601057
+[1179][      debug]   promoted_words: 15885
+[1179][      debug]   major_words: 333257
+[1179][      debug]   minor_collections: 6
+[1179][      debug]   major_collections: 3
+[1179][      debug]   compactions: 1
+[1179][      debug]   top_heap_words: 5079945
+[1179][      debug]   
+[1179][      debug] GC stats for report:
+[1179][      debug]   minor_words: 0
+[1179][      debug]   promoted_words: 0
+[1179][      debug]   major_words: 0
+[1179][      debug]   minor_collections: 0
+[1179][      debug]   major_collections: 0
+[1179][      debug]   compactions: 0
+[1179][      debug]   top_heap_words: 5079945
+[1179][      debug]   
+[1179][      debug] GC stats for main_process_full:
+[1179][      debug]   minor_words: 4.51704e+06
+[1179][      debug]   promoted_words: 784636
+[1179][      debug]   major_words: 5.37684e+06
+[1179][      debug]   minor_collections: 18
+[1179][      debug]   major_collections: 9
+[1179][      debug]   compactions: 1
+[1179][      debug]   top_heap_words: 5079945
+[1179][      debug]   
+[1179][     result] 
+  No issues found  

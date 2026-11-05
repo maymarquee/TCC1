@@ -1,0 +1,13 @@
+#0
+cwe-416.c:54: error: Use After Free(USE_AFTER_FREE)
+  accessing `sessao` that was invalidated by call to `free()` during the call to `encerrar_sessao()` on line 52. 
+  52.     encerrar_sessao(sessao);
+  53. 
+  54.     printf("Sessao %d encerrada para %s\n", sessao->id, sessao->usuario);
+                                                  ^
+  55.     return 0;
+  56. }
+
+Found 1 issue
+      Issue Type(ISSUED_TYPE_ID): #
+  Use After Free(USE_AFTER_FREE): 1

@@ -1,0 +1,8 @@
+Capturing in make/cc mode...
+Found 1 source file to analyze in /home/mayara/TCC/infer-referencia/cwe-787/infer-out
+cwe-787.c starting
+cwe-787.c DONE
+cwe-787.c starting
+cwe-787.c DONE
+
+  No issues found  

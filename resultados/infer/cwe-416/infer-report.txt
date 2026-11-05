@@ -1,0 +1,14 @@
+
+cwe-416.c:55: error: Use After Free(USE_AFTER_FREE)
+  accessing `sessao` that was invalidated by call to `free()` during the call to `encerrar_sessao()` on line 52. 
+  53. 
+  54.     /* VULNERABILIDADE (CWE-416): acessa os campos da sessão já liberada. */
+  55.     printf("Sessao %d encerrada para %s\n", sessao->id, sessao->usuario);
+                                                  ^
+  56.     return 0;
+  57. }
+
+
+Found 1 issue
+      Issue Type(ISSUED_TYPE_ID): #
+  Use After Free(USE_AFTER_FREE): 1

@@ -1,0 +1,13 @@
+#0
+cwe-401.c:34: error: Memory Leak(MEMORY_LEAK_C)
+  Memory dynamically allocated by `malloc` on line 27 is not freed after the last access at line 34, column 9. 
+  32.     memcpy(copia, mensagem, tamanho + 1);
+  33. 
+  34.     if (strncmp(copia, PREFIXO, TAM_PREFIXO) != 0) {
+              ^
+  35.         return -1;
+  36.     }
+
+Found 1 issue
+  Issue Type(ISSUED_TYPE_ID): #
+  Memory Leak(MEMORY_LEAK_C): 1

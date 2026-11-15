@@ -1,0 +1,22 @@
+cwe-476.c:36:5: runtime error: member access within null pointer of type 'struct Usuario'
+    #0 0x559ca58234b9 in exibir_saldo cwe-476.c:36
+    #1 0x559ca5823628 in main cwe-476.c:43
+    #2 0x7fd498ef81c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: a4a7992a8e66555c8141ab2a08a8465ff6e0ea65)
+    #3 0x7fd498ef828a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: a4a7992a8e66555c8141ab2a08a8465ff6e0ea65)
+    #4 0x559ca58231c4 in _start (cwe-476+0x21c4) (BuildId: 27189a3996ad4b4df4345bda2bcb92120ed5e0de)
+
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==620==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000008 (pc 0x559ca5823507 bp 0x7ffc60429c60 sp 0x7ffc60429c30 T0)
+==620==The signal is caused by a READ memory access.
+==620==Hint: address points to the zero page.
+    #0 0x559ca5823507 in exibir_saldo cwe-476.c:36
+    #1 0x559ca5823628 in main cwe-476.c:43
+    #2 0x7fd498ef81c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: a4a7992a8e66555c8141ab2a08a8465ff6e0ea65)
+    #3 0x7fd498ef828a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: a4a7992a8e66555c8141ab2a08a8465ff6e0ea65)
+    #4 0x559ca58231c4 in _start (cwe-476+0x21c4) (BuildId: 27189a3996ad4b4df4345bda2bcb92120ed5e0de)
+
+AddressSanitizer can not provide additional info.
+SUMMARY: AddressSanitizer: SEGV cwe-476.c:36 in exibir_saldo
+==620==ABORTING
+codigo de saida: 1

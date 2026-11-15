@@ -1,0 +1,59 @@
+=================================================================
+==608==ERROR: AddressSanitizer: heap-use-after-free on address 0x504000000010 at pc 0x55a3f244a4d1 bp 0x7ffe94203b80 sp 0x7ffe94203b70
+READ of size 4 at 0x504000000010 thread T0
+    #0 0x55a3f244a4d0 in main cwe-416.c:43
+    #1 0x7fe7b0cc21c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: a4a7992a8e66555c8141ab2a08a8465ff6e0ea65)
+    #2 0x7fe7b0cc228a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: a4a7992a8e66555c8141ab2a08a8465ff6e0ea65)
+    #3 0x55a3f244a1e4 in _start (cwe-416+0x11e4) (BuildId: f828f2e95c1f6aef754eb9745d2a07ae07a8b5ec)
+
+0x504000000010 is located 0 bytes inside of 36-byte region [0x504000000010,0x504000000034)
+freed by thread T0 here:
+    #0 0x7fe7b15bd4d8 in free ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:52
+    #1 0x55a3f244a3d8 in encerrar_sessao cwe-416.c:30
+    #2 0x55a3f244a41d in main cwe-416.c:41
+    #3 0x7fe7b0cc21c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: a4a7992a8e66555c8141ab2a08a8465ff6e0ea65)
+    #4 0x7fe7b0cc228a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: a4a7992a8e66555c8141ab2a08a8465ff6e0ea65)
+    #5 0x55a3f244a1e4 in _start (cwe-416+0x11e4) (BuildId: f828f2e95c1f6aef754eb9745d2a07ae07a8b5ec)
+
+previously allocated by thread T0 here:
+    #0 0x7fe7b15be9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x55a3f244a2c5 in criar_sessao cwe-416.c:18
+    #2 0x55a3f244a3fc in main cwe-416.c:35
+    #3 0x7fe7b0cc21c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: a4a7992a8e66555c8141ab2a08a8465ff6e0ea65)
+    #4 0x7fe7b0cc228a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: a4a7992a8e66555c8141ab2a08a8465ff6e0ea65)
+    #5 0x55a3f244a1e4 in _start (cwe-416+0x11e4) (BuildId: f828f2e95c1f6aef754eb9745d2a07ae07a8b5ec)
+
+SUMMARY: AddressSanitizer: heap-use-after-free cwe-416.c:43 in main
+Shadow bytes around the buggy address:
+  0x503ffffffd80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x503ffffffe00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x503ffffffe80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x503fffffff00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x503fffffff80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x504000000000: fa fa[fd]fd fd fd fd fa fa fa fa fa fa fa fa fa
+  0x504000000080: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x504000000100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x504000000180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x504000000200: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x504000000280: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==608==ABORTING
+codigo de saida: 1

@@ -1,12 +1,12 @@
 
-cwe-476.c:46: error: Null Dereference(NULLPTR_DEREFERENCE)
-  `usuario` could be null (from the call to `buscar_usuario()` on line 43) and is dereferenced. 
-  44. 
-  45.     /* VULNERABILIDADE (CWE-476): "usuario" é NULL se o nome não for encontrado. */
-  46.     printf("Saldo de %s: %.2f\n", usuario->nome, usuario->saldo);
+cwe-476.c:36: error: Null Dereference(NULLPTR_DEREFERENCE)
+  `usuario` could be null (from the call to `buscar_usuario()` on line 34) and is dereferenced. 
+  34.     Usuario *usuario = buscar_usuario(nome);
+  35. 
+  36.     printf("Saldo de %s: %.2f\n", usuario->nome, usuario->saldo);
                                         ^
-  47. }
-  48. 
+  37. }
+  38. 
 
 
 Found 1 issue

@@ -1,12 +1,12 @@
 #0
-cwe-415.c:40: error: Use After Free(USE_AFTER_FREE)
-  accessing `buffer` that was invalidated by call to `free()` on line 31. 
-  38. 
-  39. fim:
-  40.     free(buffer);
+cwe-415.c:30: error: Use After Free(USE_AFTER_FREE)
+  accessing `buffer` that was invalidated by call to `free()` on line 21. 
+  28. 
+  29. fim:
+  30.     free(buffer);
           ^
-  41.     return status;
-  42. }
+  31.     return status;
+  32. }
 
 Found 1 issue
       Issue Type(ISSUED_TYPE_ID): #

@@ -1,5 +1,5 @@
 Capturing in make/cc mode...
-Found 1 source file to analyze in /home/mayara/TCC/infer-referencia/cwe-416/infer-out
+Found 1 source file to analyze in /tmp/tmp.saLJ3nrtQN/infer-out
 cwe-416.c starting
 cwe-416.c DONE
 cwe-416.c starting
@@ -7,14 +7,14 @@ cwe-416.c DONE
 cwe-416.c starting
 cwe-416.c DONE
 
-cwe-416.c:55: error: Use After Free(USE_AFTER_FREE)
-  accessing `sessao` that was invalidated by call to `free()` during the call to `encerrar_sessao()` on line 52. 
-  53. 
-  54.     /* VULNERABILIDADE (CWE-416): acessa os campos da sessão já liberada. */
-  55.     printf("Sessao %d encerrada para %s\n", sessao->id, sessao->usuario);
+cwe-416.c:43: error: Use After Free(USE_AFTER_FREE)
+  accessing `sessao` that was invalidated by call to `free()` during the call to `encerrar_sessao()` on line 41. 
+  41.     encerrar_sessao(sessao);
+  42. 
+  43.     printf("Sessao %d encerrada para %s\n", sessao->id, sessao->usuario);
                                                   ^
-  56.     return 0;
-  57. }
+  44.     return 0;
+  45. }
 
 
 Found 1 issue

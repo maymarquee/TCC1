@@ -1,5 +1,5 @@
 Capturing in make/cc mode...
-Found 1 source file to analyze in /home/mayara/TCC/infer-referencia/cwe-415/infer-out
+Found 1 source file to analyze in /tmp/tmp.ZyxtWipB0D/infer-out
 cwe-415.c starting
 cwe-415.c DONE
 cwe-415.c starting
@@ -7,14 +7,14 @@ cwe-415.c DONE
 cwe-415.c starting
 cwe-415.c DONE
 
-cwe-415.c:42: error: Use After Free(USE_AFTER_FREE)
-  accessing `buffer` that was invalidated by call to `free()` on line 32. 
-  40. fim:
-  41.     /* VULNERABILIDADE (CWE-415): no caminho de erro, libera "buffer" de novo. */
-  42.     free(buffer);
+cwe-415.c:30: error: Use After Free(USE_AFTER_FREE)
+  accessing `buffer` that was invalidated by call to `free()` on line 21. 
+  28. 
+  29. fim:
+  30.     free(buffer);
           ^
-  43.     return status;
-  44. }
+  31.     return status;
+  32. }
 
 
 Found 1 issue

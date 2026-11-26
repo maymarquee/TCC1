@@ -1,0 +1,18 @@
+cwe-416.c: In function ‘main’:
+cwe-416.c:43:5: warning: use after ‘free’ of ‘sessao’ [CWE-416] [-Wanalyzer-use-after-free]
+cwe-416.c:33:5: note: (1) entry to ‘main’
+cwe-416.c:35:22: note: (2) calling ‘criar_sessao’ from ‘main’
+cwe-416.c:16:9: note: (3) entry to ‘criar_sessao’
+cwe-416.c:18:22: note: (4) allocated here
+cwe-416.c:20:8: note: (5) assuming ‘sessao’ is non-NULL
+cwe-416.c:20:8: note: (6) following ‘false’ branch (when ‘sessao’ is non-NULL)...
+cwe-416.c:23:16: note: (7) ...to here
+cwe-416.c:35:22: note: (8) returning to ‘main’ from ‘criar_sessao’
+cwe-416.c:37:8: note: (9) following ‘false’ branch (when ‘sessao’ is non-NULL)...
+cwe-416.c:41:5: note: (10) ...to here
+cwe-416.c:41:5: note: (11) calling ‘encerrar_sessao’ from ‘main’
+cwe-416.c:28:6: note: (12) entry to ‘encerrar_sessao’
+cwe-416.c:30:5: note: (13) freed here
+cwe-416.c:41:5: note: (14) returning to ‘main’ from ‘encerrar_sessao’
+cwe-416.c:43:5: note: (15) use after ‘free’ of ‘sessao’; freed at (13)
+codigo de saida: 0

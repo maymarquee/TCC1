@@ -1,0 +1,11 @@
+cwe-415.c: In function ‘gerar_relatorio’:
+cwe-415.c:30:5: warning: double-‘free’ of ‘buffer’ [CWE-415] [-Wanalyzer-double-free]
+cwe-415.c:14:20: note: (1) allocated here
+cwe-415.c:16:8: note: (2) assuming ‘buffer’ is non-NULL
+cwe-415.c:16:8: note: (3) following ‘false’ branch (when ‘buffer’ is non-NULL)...
+cwe-415.c:20:26: note: (4) ...to here
+cwe-415.c:20:8: note: (5) following ‘true’ branch...
+cwe-415.c:21:9: note: (6) ...to here
+cwe-415.c:21:9: note: (7) first ‘free’ here
+cwe-415.c:30:5: note: (8) second ‘free’ here; first ‘free’ was at (7)
+codigo de saida: 0

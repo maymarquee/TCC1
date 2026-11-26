@@ -1,0 +1,10 @@
+cwe-401.c: In function ‘processar_mensagem’:
+cwe-401.c:23:16: warning: leak of ‘copia’ [CWE-401] [-Wanalyzer-malloc-leak]
+cwe-401.c:15:19: note: (1) allocated here
+cwe-401.c:17:8: note: (2) assuming ‘copia’ is non-NULL
+cwe-401.c:17:8: note: (3) following ‘false’ branch (when ‘copia’ is non-NULL)...
+cwe-401.c:20:5: note: (4) ...to here
+cwe-401.c:22:8: note: (5) following ‘true’ branch...
+cwe-401.c:23:16: note: (6) ...to here
+cwe-401.c:23:16: note: (7) ‘copia’ leaks here; was allocated at (1)
+codigo de saida: 0

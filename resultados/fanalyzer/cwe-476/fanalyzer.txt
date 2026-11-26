@@ -1,0 +1,16 @@
+cwe-476.c: In function ‘exibir_saldo’:
+cwe-476.c:36:5: warning: dereference of NULL ‘usuario’ [CWE-476] [-Wanalyzer-null-dereference]
+cwe-476.c:32:6: note: (1) entry to ‘exibir_saldo’
+cwe-476.c:34:24: note: (2) calling ‘buscar_usuario’ from ‘exibir_saldo’
+cwe-476.c:20:10: note: (3) entry to ‘buscar_usuario’
+cwe-476.c:24:26: note: (4) following ‘true’ branch (when ‘i < total’)...
+cwe-476.c:25:13: note: (5) ...to here
+cwe-476.c:25:12: note: (6) following ‘false’ branch (when the strings are non-equal)...
+cwe-476.c:24:36: note: (7) ...to here
+In file included from /usr/include/strings.h:23,
+                 from /usr/include/string.h:462,
+                 from cwe-476.c:7:
+cwe-476.c:29:12: note: (8) ‘0’ is NULL
+cwe-476.c:34:24: note: (9) return of NULL to ‘exibir_saldo’ from ‘buscar_usuario’
+cwe-476.c:36:5: note: (10) dereference of NULL ‘usuario’
+codigo de saida: 0
